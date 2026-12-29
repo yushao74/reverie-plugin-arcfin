@@ -1,0 +1,45 @@
+旁观者·弧鲨（Arcfin）源码可见非商业许可 1.0
+LicenseRef-Arcfin-NonCommercial
+适用版本 0.21.6 ｜ 发布署名 yushao74
+
+一、适用范围
+本许可适用于权利人有权许可的弧鲨插件、源代码及随附界面和素材。第三方内容仍适用各自的许可。此为自定义许可，未授予的权利由权利人保留。
+
+二、免费使用和学习
+你可以免费安装、运行、备份本插件，查看和学习源码，并为个人非商业用途修改、测试和使用自己的版本。
+
+三、画师的商业创作
+你可以在接单、受雇创作或其他商业绘画过程中运行本插件作为陪画工具。你可以发表、交付、授权和出售自己的画作，无需因运行本插件而署名、付费或公开画作源文件。此项允许不包括提取本插件代码、界面或素材作为商品内容出售。
+
+四、禁止商业利用插件
+未经权利人另行书面许可，不得商业利用本插件、其代码、素材或任何改版。禁止行为包括出售、转售、付费下载、订阅解锁、商业捆绑、以插件引流变现，以及将插件或其组成部分集成到收费产品或服务中。免费提供插件但通过捆绑收费等方式间接获利同样受限。第三条允许的绘画活动不受此限制。
+
+五、送审与分发
+允许 ReveriePaint 官方维护者为准入审核而复制、检查和测试送审版本。经权利人提交并获准上架后，允许官方插件市场免费展示、索引并提供未经修改的指定版本，须在下载处或随包提供本许可，并保留作者署名。其他人可分享官方发布页链接。除前述授权或法律另有规定外，公开转载、镜像分发或发布改版须另获权利人书面许可。
+
+六、其他
+在法律允许的范围内，插件按现状提供，不保证兼容所有设备或持续无故障运行。本许可不影响法律规定的不可排除的权利。中英文如有歧义，以中文为准。
+
+────────────────────────────
+
+Arcfin Source-Available Noncommercial License 1.0
+LicenseRef-Arcfin-NonCommercial
+Covered version 0.21.6 | Published under the name yushao74
+
+1. Scope
+This license covers the Arcfin plugin, source code, interface and bundled assets to the extent the rights holder can license them. Third-party materials retain their own terms. This is a custom license. All rights not granted are reserved.
+
+2. Free use and study
+You may install, run and back up the plugin free of charge, inspect and study its source, and modify, test and use your own version for personal noncommercial purposes.
+
+3. Commercial artwork
+You may run the plugin as a drawing companion during commissions, employment or other commercial art work. You may publish, deliver, license and sell your own artwork without crediting the plugin, paying a fee or disclosing artwork source files merely because you ran it. This permission does not cover extracting plugin code, interface elements or assets for sale as product content.
+
+4. No commercial exploitation of the plugin
+Without separate written permission from the rights holder, you may not commercially exploit the plugin, its code, assets or modified versions. This includes sale, resale, paid downloads, subscription access, commercial bundling, monetized traffic generation and integration into paid products or services. Indirect monetization, such as offering the plugin free in a paid bundle, is also prohibited. Section 3 remains in effect.
+
+5. Review and distribution
+Official ReveriePaint maintainers may copy, inspect and test the submitted version for marketplace review. Once submitted by the rights holder and approved, the official marketplace may display, index and distribute the designated unmodified version free of charge, keeping author credit and making this license available with the package or at the download location. Others may link to the official release page. Unless permitted above or by law, public redistribution, mirroring and publication of modified versions require separate written permission from the rights holder.
+
+6. Other terms
+To the extent permitted by law, the plugin is supplied as is, without a guarantee of compatibility or uninterrupted operation. This license does not affect mandatory statutory rights. The Chinese text controls in case of ambiguity.

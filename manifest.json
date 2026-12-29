@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "apiVersion": 1,
+  "id": "local.bystander.arcfin",
+  "name": "Arcfin",
+  "version": "0.21.6",
+  "minAppVersion": "1.17.0",
+  "type": "script_js",
+  "description": "A quiet shark swims on the visible canvas, dives during long drawing sessions and returns when you pause.",
+  "permissions": [
+    "document_meta",
+    "layer_read"
+  ],
+  "script": "scripts/main.js",
+  "panels": [
+    {
+      "id": "test",
+      "name": "旁观者",
+      "html": "ui/index.html",
+      "width": 220,
+      "height": 170
+    }
+  ],
+  "actions": [
+    {
+      "id": "tick",
+      "name": "动画步进（内部用）",
+      "entry": "tick",
+      "stylus": false
+    }
+  ],
+  "author": "yushao74",
+  "license": "LicenseRef-Arcfin-NonCommercial",
+  "homepage": "https://github.com/yushao74/reverie-plugin-arcfin"
+}
