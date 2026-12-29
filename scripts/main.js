@@ -1360,7 +1360,7 @@ function tick(s){
     }
     if(s.ui20==="show"&&s.ticket25){
       var prior=read();
-      if(prior&&(prior.ticket25===s.ticket25||prior.dead19||prior.id>s.ticket25))return;
+      if(prior&&(prior.stop26>=s.ticket25||prior.ticket25===s.ticket25||prior.dead19||prior.id>s.ticket25))return;
     }
     if(["show","face","hide","hunt","sleep","catch","faces17","move","wakeText","demo","revive19","pace20","quiet20","hunt20","eco20","alpha27"].indexOf(s.ui20)>=0)panel({action:s.ui20,ticket25:s.ticket25});
     return;

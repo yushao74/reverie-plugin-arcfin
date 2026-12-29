@@ -1,6 +1,6 @@
 旁观者·弧鲨（Arcfin）源码可见非商业许可 1.0
 LicenseRef-Arcfin-NonCommercial
-适用版本 0.21.6 ｜ 发布署名 yushao74
+适用版本 0.21.7 ｜ 发布署名 yushao74
 
 一、适用范围
 本许可适用于权利人有权许可的弧鲨插件、源代码及随附界面和素材。第三方内容仍适用各自的许可。此为自定义许可，未授予的权利由权利人保留。
@@ -24,7 +24,7 @@ LicenseRef-Arcfin-NonCommercial
 
 Arcfin Source-Available Noncommercial License 1.0
 LicenseRef-Arcfin-NonCommercial
-Covered version 0.21.6 | Published under the name yushao74
+Covered version 0.21.7 | Published under the name yushao74
 
 1. Scope
 This license covers the Arcfin plugin, source code, interface and bundled assets to the extent the rights holder can license them. Third-party materials retain their own terms. This is a custom license. All rights not granted are reserved.
